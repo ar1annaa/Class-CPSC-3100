@@ -1,0 +1,6 @@
+Rent hello
+Gas 150 
+Food 400 
+Clothing 100 
+Misc 50 
+Car_Payment 350
